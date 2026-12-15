@@ -1,0 +1,4 @@
+[project]
+name = "terib"
+version = "0.1.0"
+description = "terib - not before for TLS certificates, in Python"
