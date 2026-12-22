@@ -36,7 +36,7 @@ code = run(["--format ndjson", "sample.tls"])
 raise SystemExit(code)
 ```
 
-Exit codes: 0 clean, 1 findings, 2 unreadable input.
+Exit codes: 0 clean, 1 findings, 4 unreadable input.
 
 ## Flags
 
