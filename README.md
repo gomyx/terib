@@ -95,3 +95,11 @@ Output is ordered and reproducible. Findings go to stdout, diagnostics to stderr
 ## History
 
 - main: work in progress.
+
+## Docs files
+
+- https://raw.githubusercontent.com/gomyx/terib/main/docs/goral.md
+- https://raw.githubusercontent.com/gomyx/terib/main/docs/gureb.md
+- https://raw.githubusercontent.com/fehoz/ceqap/main/docs/pekur.md
+- https://raw.githubusercontent.com/fehoz/pahow/main/docs/rateb.md
+- https://raw.githubusercontent.com/fehoz/vajaw/main/docs/zudop.md
